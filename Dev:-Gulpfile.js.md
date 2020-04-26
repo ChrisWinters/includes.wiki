@@ -40,8 +40,8 @@ Includes uses Gulp and Bootstrap 4 to style the plugin admin area, bump version 
 
 #### Generated Stylesheets
 
-* ``` [ssets/css/style.min.css](https://github.com/ChrisWinters/includes/blob/master/assets/css/style.min.css) ``` Project stylesheet
-* ``` [assets/css/style.css](https://github.com/ChrisWinters/includes/blob/master/assets/css/style.css) ``` Used for debugging
+* [``` assets/css/style.min.css ```](https://github.com/ChrisWinters/includes/blob/master/assets/css/style.min.css) Project stylesheet
+* [``` assets/css/style.css ```](https://github.com/ChrisWinters/includes/blob/master/assets/css/style.css) Used for debugging
 
 
 **Note:** The class [``` inc/classes/class-plugin-admin.php ```](https://github.com/ChrisWinters/includes/blob/master/inc/classes/class-plugin-admin.php#L141) within the method ``` enqueue() ``` contains the WordPress function to enqueue the stylesheet within the plugin admin area.
