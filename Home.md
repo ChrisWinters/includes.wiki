@@ -22,11 +22,12 @@ The [Directory & File Tree](https://github.com/ChrisWinters/includes/wiki/Direct
 
 ## Extending
 
-The internal only posttype-includes.php template comes with two action hooks before and after content display.
+The internal only posttype-includes.php template comes with two action hooks before and after content display.  This admin area only template fires when viewing the sample-output of an Include.
 
 * Before Content Action Hook Name: ``` includes_before_posttype_content ```
 * After Cotnent Action Hook Name: ``` includes_after_posttype_content ```
 
+**Example**
 ```
 /**
  * Any Custom Content Before Includes Post Type Content
@@ -42,6 +43,7 @@ function customprefix_before_includes_content() {
 add_action( 'includes_before_posttype_content', 'customprefix_before_includes_content' );
 ```
 
+**Example**
 ```
 /**
  * Any Custom Content After Includes Post Type Content
