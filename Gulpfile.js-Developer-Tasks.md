@@ -1,4 +1,4 @@
-# Gulpfile.js & Bootstrap 4
+# Gulpfile.js Developer Tasks
 
 Includes uses Gulp and Bootstrap 4 to style the plugin admin area, bump version numbers, and to build translation strings.
 
