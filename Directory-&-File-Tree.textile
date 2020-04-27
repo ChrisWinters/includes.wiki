@@ -1,7 +1,3 @@
-The tree output below is the Includes plugin only and excludes [PUC](https://github.com/ChrisWinters/includes/tree/master/inc/puc) and [SDK](https://github.com/ChrisWinters/includes/tree/master/inc/sdk) vendor files.
-
-``` sudo apt-get install tree ```
-Type command ``` tree ``` to output tree
 
 ├── assets
 │   ├── css
