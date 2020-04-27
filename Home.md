@@ -9,8 +9,8 @@ The [Directory & File Tree](https://github.com/ChrisWinters/includes/wiki/Direct
 
 ### Tree
 
-``` sudo apt-get install tree ```
-Type command ``` tree ``` to output tree
+* ``` sudo apt-get install tree ```
+* Type command ``` tree ``` to output tree
 
 
 
