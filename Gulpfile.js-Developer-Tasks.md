@@ -1,4 +1,4 @@
-## (Gulpfile.js)[https://github.com/ChrisWinters/includes/tree/master/gulpfile.js]
+## [Gulpfile.js](https://github.com/ChrisWinters/includes/tree/master/gulpfile.js)
 
 Includes uses Gulp to import plugin assets (Bootstrap 4), bump version numbers, and to build translation strings.
 
