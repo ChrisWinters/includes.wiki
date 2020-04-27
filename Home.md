@@ -1,4 +1,4 @@
-## Includes WordPress Plugin Wiki
+## Includes Wiki
 
 Things to know for those who need to know.
 
