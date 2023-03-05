@@ -1,4 +1,4 @@
-## Install and activate
+## Download, install, and activate
 
 [Download](https://github.com/ChrisWinters/includes/raw/master/includes.zip), install, and activate the plugin. Once activated the Includes plugin will update just like other WordPress plugin.
 
