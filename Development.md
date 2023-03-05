@@ -25,9 +25,9 @@ Includes uses NPM to manage the development build, bump version numbers, zip the
 
 ## [Sassy Cascading Style Sheets](https://sass-lang.com/)
 
-[_custom-styling.scss](https://github.com/ChrisWinters/includes/blob/master/_src/scss/_custom-styling.scss) Add custom styling to the project
-[_custom-variables.scss](https://github.com/ChrisWinters/includes/blob/master/_src/scss/_custom-variables.scss) Set custom variables for the project
-[style.scss](https://github.com/ChrisWinters/includes/blob/master/_src/scss/style.scss) Required project imports, import stripped down Bootstrap 5
+* [_custom-styling.scss](https://github.com/ChrisWinters/includes/blob/master/_src/scss/_custom-styling.scss) Add custom styling to the project
+* [_custom-variables.scss](https://github.com/ChrisWinters/includes/blob/master/_src/scss/_custom-variables.scss) Set custom variables for the project
+* [style.scss](https://github.com/ChrisWinters/includes/blob/master/_src/scss/style.scss) Required project imports, import stripped down Bootstrap 5
 
 ## Build files
 
