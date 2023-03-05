@@ -92,7 +92,6 @@ function includes_before_content(): void {
 	$html  = '<div class="container">';
 	$html .= '<div class="row">';
 	$html .= '<div class="col">';
-
 	return $html;
 }
 
@@ -132,11 +131,11 @@ The parent Include can include multiple child Includes, as long as the child Inc
 
 Includes within categories can be rotated using both the category and orderby attributes together.
 
-Example Shortcode: ``` [includes category="category-slug" orderby="rand"] ```
+**Example**: ``` [includes category="category-slug" orderby="rand"] ```
 
-• Create several Includes, containing content to be rotated and each assigned to the same category.
- 1. Set the title to something helpful: "Footer Widget Links - Group 1" or any format you would like to follow.
- 2. Under the Categories Metabox, click + Add New Category and create a custom category to group related items into. Group them based on the location they will be Included at, ie: Sidebar, Footer Right Widget, etc.
+• Create several Includes, containing content to be rotated and each assigned to the same category
+ 1. Set the title to something helpful: "Footer Widget Links - Group 1" or any format you would like to follow
+ 2. Under the Categories Metabox, click + Add New Category and create a custom category to group related items into. Group them based on the location they will be Included at, ie: Sidebar, Footer Right Widget, etc
 
 ### Automatically Updating/Changing Homepage
 
@@ -144,20 +143,21 @@ This requires grouping related homepage Includes into the same category, schedul
 
 **Step 1**:
 
-• Create Includes that will each contain the guts/body of the homepage content, creating unique variations for different promotions, holidays, visual changes, split tests, etc.
- 1. Set the title to something helpful: "Homepage - Date | Promo X" or any format you would like to follow.
- 2. Modify the post Permalink slug to something short and relevant: promo-x.
- 3. Under the Categories Metabox, click + Add New Category and create a custom homepage category to group related homepages into.
- 4. Build the page / add some content; temporary text will work for now or copy over your current homepage Page if you already have one.
-• Duplicate the above step( s ) for each new homepage variation. Use the [WordPress.org hosted plugin](https://wordpress.org/plugins/duplicate-post/) to easily Duplicate Posts of any type.
- 1. Group related custom homepages into the same category.
- 2. Schedule future updates for page variations as you would any other post/page. You can also schedule the child Includes to update/change.
+• Create Includes that will each contain the guts/body of the homepage content, creating unique variations for different promotions, holidays, visual changes, split tests, etc
+ 1. Set the title to something helpful: "Homepage - Date | Promo X" or any format you would like to follow
+ 2. Modify the post Permalink slug to something short and relevant: promo-x
+ 3. Under the Categories Metabox, click + Add New Category and create a custom homepage category to group related homepages into
+ 4. Build the page / add some content; temporary text will work for now or copy over your current homepage Page if you already have one
+
+• Duplicate the above step( s ) for each new homepage variation. Use the [WordPress.org hosted plugin](https://wordpress.org/plugins/duplicate-post/) to easily Duplicate Posts of any type
+ 1. Group related custom homepages into the same category
+ 2. Schedule future updates for page variations as you would any other post/page. You can also schedule the child Includes to update/change
 
 **Step 2**:
 
-• Edit your current homepage Page or create a new homepage Page that use the Includes category shortcode. Depending on how your homepage setup works, your homepage Page may have HTML ( like containers, etc ) within it or the Includes may contain all of the HTML.
- 1. Set the title to "Homepage" and the Permalink slug to lowercase version "homepage."
- 2. Add the [includes category="your-category-slug" orderby="date"] to the page body. If you are using the Classic editor click the "Text" tab to paste the shortcode. If you're using the Gutenberg editor, click the + icon to Write your story, with the dialog box open select the Widgets panel, then click the Shortcode icon and enter the entire Includes category shortcode into the input box.
+• Edit your current homepage Page or create a new homepage Page that use the Includes category shortcode. Depending on how your homepage setup works, your homepage Page may have HTML ( like containers, etc ) within it or the Includes may contain all of the HTML
+ 1. Set the title to "Homepage" and the Permalink slug to lowercase version "homepage"
+ 2. Add the ``` [includes category="your-category-slug" orderby="date"] ``` to the page body - if you are using the Classic editor click the "Text" tab to paste the shortcode. If you're using the Gutenberg editor, click the + icon to Write your story, with the dialog box open select the Widgets panel, then click the Shortcode icon and enter the entire Includes category shortcode into the input box
 
 **Step 3**:
 
@@ -197,12 +197,12 @@ For SEO driven tests, wait a few days to make sure the change does not fluctuate
 
 **Step 1**:
 
-• Create 2+ Includes, each of which will contain a unique copy to split test.
- 1. Set the title to something helpful: "Promo X - Version 1" or any format you would like to follow.
- 2. If needed, modify the post Permalink slug to something short and relevant: promo-x-version-1.
- 3. Under the Categories Metabox, click + Add New Category and create a custom split test category or a unique category for this test.
-• Duplicate the above step( s ) for each new homepage variation. Use the [WordPress.org hosted plugin](https://wordpress.org/plugins/duplicate-post/) to easily Duplicate Posts of any type.
- 1. Remember to group related split tests into the same category.
+• Create 2+ Includes, each of which will contain a unique copy to split test
+ 1. Set the title to something helpful: "Promo X - Version 1" or any format you would like to follow
+ 2. If needed, modify the post Permalink slug to something short and relevant: promo-x-version-1
+ 3. Under the Categories Metabox, click + Add New Category and create a custom split test category or a unique category for this test
+• Duplicate the above step( s ) for each new homepage variation. Use the [WordPress.org hosted plugin](https://wordpress.org/plugins/duplicate-post/) to easily Duplicate Posts of any type
+ 1. Remember to group related split tests into the same category
 
 ### Opt-in Form Management and Rotation
 
@@ -212,11 +212,11 @@ However, grouping related opt-in forms into categories will allow you to rotate/
 
 Most variations are simple enough to make, however at some point all of us start to run dry on ideas so below is a few ideas that you can use to help add a few extra forms to the rotation.
 
-* Pre-holiday ( week before ) & and holiday ( week of ) design changes.
-* National holiday recognition, ie: national pizza day, bake a cake day, etc.
-* Major upcoming sales/promotions, like Black Friday or spring clearance sales.
-* Opt-in to get access/download, etc lead generators that are not full time promotions.
-* Forms in different locations ( ie footer vs. sidebar ) should be unique from each other; mix up the promotional hook, the look, design/color, make them unique. While forms within the same category or display location ( ie footer left widget ) might only slightly change; everything is the same other than the labels are inside the form inputs rather than above each input.
+* Pre-holiday ( week before ) & and holiday ( week of ) design changes
+* National holiday recognition, ie: national pizza day, bake a cake day, etc
+* Major upcoming sales/promotions, like Black Friday or spring clearance sales
+* Opt-in to get access/download, etc lead generators that are not full time promotions
+* Forms in different locations ( ie footer vs. sidebar ) should be unique from each other; mix up the promotional hook, the look, design/color, make them unique. While forms within the same category or display location ( ie footer left widget ) might only slightly change; everything is the same other than the labels are inside the form inputs rather than above each input
 
 ### Other Possible Uses
 
