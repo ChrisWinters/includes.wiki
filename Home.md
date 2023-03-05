@@ -1,4 +1,4 @@
-[Includes for WordPress](https://github.com/ChrisWinters/includes) - Include Content Anywhere
+**[Includes for WordPress](https://github.com/ChrisWinters/includes) - Include Content Anywhere**
 
 ## Download, install, and activate
 
