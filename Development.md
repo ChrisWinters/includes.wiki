@@ -33,8 +33,8 @@ Includes uses NPM to manage the development build, bump version numbers, zip the
 
 The ``` _src/ ``` directory contains all project build files.
 ```
-├── _src
-│   ├── scss
+├── _src/
+│   ├── scss/
 │   │   ├── _custom-styling.scss | Plugin admin styling
 │   │   ├── _custom-variables.scss | Override Bootstrap 5 variables
 │   │   ├── style.scss | Include stripped down Bootstrap 5 and plugin styling
