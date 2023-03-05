@@ -1,6 +1,6 @@
-## [package.json](https://github.com/ChrisWinters/includes/blob/master/package.json)
+## Updating
 
-Includes uses [NPM](https://www.npmjs.com/) to manage the development build, bump version numbers, zip the project, and to build translation strings.
+View the [package.json](https://github.com/ChrisWinters/includes/blob/master/package.json) to view dependencies, commands, manage the development build, bump version numbers, zip the project, and to build translation strings.
 
 ### Build commands
 
@@ -50,9 +50,3 @@ The ``` _src/ ``` directory contains all project build files.
 ├── version.js | Bumps plugin and WordPress tested versions, sets updated date
 ├── zipFiles.js | Copies project into /zip/ directory and compresses into includes.zip file
 ```
-
-## Plugin updates
-
-The Includes plugin uses [YahnisElsts/plugin-update-checker](https://github.com/YahnisElsts/plugin-update-checker) to allow updates to work like any other WordPress plugin - other than it updates from GitHub instead of the official WordPress repo.
-
-Running ``` npm run version ``` automatically populates the [updates.json](https://github.com/ChrisWinters/includes/blob/master/updates.json) file. Plugin update checker reads this file to check if an update is pending.
