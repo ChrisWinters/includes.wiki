@@ -32,7 +32,7 @@ Includes uses NPM to manage the development build, bump version numbers, zip the
 ## Build files
 
 The ``` _src/ ``` directory contains all project build files.
-
+```
 ├── _src
 │   ├── scss
 │   │   ├── _custom-styling.scss | Plugin admin styling
@@ -49,3 +49,4 @@ The ``` _src/ ``` directory contains all project build files.
 ├── replacer.js | Run replace tasks (bump version number, etc)
 ├── version.js | Bumps plugin and WordPress tested versions, sets updated date
 ├── zipFiles.js | Copies project into /zip/ directory and compresses into includes.zip file
+```
