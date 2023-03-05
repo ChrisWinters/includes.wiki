@@ -1,23 +1,68 @@
 ## Includes Wiki
 
-Things to know for those who need to know.
+Once activated the plugin creates a custom post type, taxonomy, and shortcode all of which are called "includes."
 
-## Directory & File Tree
+### Shortcodes
 
-The [Directory & File Tree](https://github.com/ChrisWinters/includes/wiki/Directory-&-File-Tree) excludes [PUC](https://github.com/ChrisWinters/includes/tree/master/inc/puc) and [SDK](https://github.com/ChrisWinters/includes/tree/master/inc/sdk) vendor files.
+* ``` [includes slug="post-slug"] ``` Displays post content from the Includes post type, and optionally all posts and pages
+* ``` [includes code slug="post-slug"] ``` Displays code content from the Includes post type
+* ``` [includes category="category-slug"] ``` Displays post content based on the category slug
 
+#### Attributes
 
-### Tree
+The ``` [includes] ``` shortcode requires either the ``` slug ```, or ``` category ``` attributes for the shortcode to function property.
 
-* ``` sudo apt-get install tree ```
-* Type command ``` tree ``` to output tree
+**Default shortcodes**:
+``` [includes slug="post-slug"] ```
+``` [includes category="category-slug"] ```
 
+**If enabled**:
+``` [includes code slug="post-slug"] ```
+``` [includes code category="category-slug"] ```
 
+When the ``` category ``` attribute is used two extra attributes can be applied: ``` orderby ``` and ``` order ```.
 
-## Development
+```
+**Attribute:** orderby
+none | No order
+ID | Order by post id
+date | Order by  published date
+title | Order by post title
+slug | Order by post slug
+rand | Randomize order
+modified | Order by modified date
 
-* [Gulpfile.js Developer Tasks](https://github.com/ChrisWinters/includes/wiki/Gulpfile.js-Developer-Tasks)
+**Attribute:** order
+desc | Descending order ( default )
+asc | Ascending Order
+```
 
+## Plugin settings
+
+In the left WP Admin area menu select the "Includes" menu, then click the "Settings" link to open plugin settings.
+
+### Default enabled user interface features
+
+* [x] Enable shortcode viewer: Uses an empty template to view/test Includes
+* [x] Enable includes shortcode field(s) on Includes post type view
+* [x] Enable includes shortcode field(s) on category term pages
+* [x] Enable shortcode widget - a custom widget that renders shortcodes
+
+### Default disabled user interface features
+
+* [ ] Add shortcode(s) to classic widgets. Renders shortcode content in block widgets.
+* [ ] Enable code editor and allow the Includes shortcode to render saved code
+
+### Other default disabled features
+
+* [ ] Allow "slugs" from posts and pages to be used by the Includes shortcode
+* [ ] Allow post and page titles to render shortcodes
+* [ ] Allow menus to render shortcodes
+* [ ] Allow widgets to render shortcodes
+
+#### PHP Memory Limits
+
+The above 4 "other default disabled features" will consume more PHP memory, while minor it is still more. The more features that get enabled, the more memory that PHP will use. Some hosting providers, themes, and other plugins sometimes reach PHP memory limits when using these features. Use them sparingly.
 
 
 ## Extending
