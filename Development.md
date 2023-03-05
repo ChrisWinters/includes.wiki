@@ -2,7 +2,7 @@
 
 Includes uses NPM to manage the development build, bump version numbers, zip the project, and to build translation strings.
 
-### Commands
+### Build commands
 
 * **Install the project**: ``` npm install ```
 * **Build stylesheets**: ``` npm run css ```
