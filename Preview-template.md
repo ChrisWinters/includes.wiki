@@ -6,14 +6,14 @@ Advanced users can override the default template by creating the file ``` templa
 
 The preview template comes with two action hooks before and after content display.
 
-* Before content hook: ``` do_action('includes_before_content'); ```
-* After content hook: ``` do_action('includes_after_content'); ```
+### Before content hook
 
-### Example of opening a container, row, and column before the included content
+**Template hook**: ``` do_action('includes_before_content'); ```
 
+#### Example callback
 ```
 /**
- * Any Custom Content Before Includes Post Type Content
+ * Open container, row, and col before included content.
  */
 function includes_before_content(): void {
 	$html  = '<div class="container">';
@@ -25,11 +25,14 @@ function includes_before_content(): void {
 add_action( 'includes_before_content', 'includes_before_content' );
 ```
 
-### Example of closing a column, row and container after the included content
+### After content hook
 
+**Template hook**: ``` do_action('includes_after_content'); ```
+
+#### Example callback
 ```
 /**
- * Any Custom Content After Includes Post Type Content
+ * Close col, row, and container after included content.
  */
 function includes_after_content(): void {
 	$html  = '</div><!-- .col -->';
