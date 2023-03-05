@@ -51,8 +51,8 @@ The ``` _src/ ``` directory contains all project build files.
 ├── zipFiles.js | Copies project into /zip/ directory and compresses into includes.zip file
 ```
 
-## [updates.json](https://github.com/ChrisWinters/includes/blob/master/updates.json)
+## Plugin updates
 
 The Includes plugin uses [YahnisElsts/plugin-update-checker](https://github.com/YahnisElsts/plugin-update-checker) to allow updates to work like any other WordPress plugin - other than it updates from GitHub instead of the official WordPress repo.
 
-Running ``` npm run version ``` automatically populates the updates.json file. Plugin update checker reads this file to check if an update is pending.
+Running ``` npm run version ``` automatically populates the [updates.json](https://github.com/ChrisWinters/includes/blob/master/updates.json) file. Plugin update checker reads this file to check if an update is pending.
