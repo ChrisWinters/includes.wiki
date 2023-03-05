@@ -64,7 +64,7 @@ In the left WP Admin area menu select the "Includes" menu, then click the "Setti
 
 The above 4 "other default disabled features" will consume more PHP memory, while minor it is still more. The more features that get enabled, the more memory that PHP will use. Some hosting providers, themes, and other plugins sometimes reach PHP memory limits when using these features. Use them sparingly.
 
-### Includes within Includes
+#### Includes within Includes
 
 Includes within Includes works when stacking one level deep in direct line ( parent -> child or child -> parent ). In rare cases, stacking Includes can cause issues with some themes and may consume more memory than your host provides - stack only when needed!
 
