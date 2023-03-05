@@ -10,13 +10,7 @@ Once activated the plugin creates a custom post type, taxonomy, and shortcode al
 
 #### Attributes
 
-The ``` [includes] ``` shortcode requires either the ``` slug ```, or ``` category ``` attributes for the shortcode to function property.
-
-**Shortcodes**:
-
-* ``` [includes slug="post-slug"] ```
-* ``` [includes code slug="post-slug"] ```
-* ``` [includes category="category-slug"] ```
+The ``` [includes] ``` shortcode **requires** either the ``` slug ```, or ``` category ``` attributes for the shortcode to function property.
 
 When the ``` category ``` attribute is used two extra attributes can be applied: ``` orderby ``` and ``` order ```.
 
