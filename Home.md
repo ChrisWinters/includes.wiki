@@ -73,3 +73,9 @@ A typical use case would be injecting html blocks into to a page to complete the
 Keeping the example in mind above, an incorrect usage example would be adding another child Include inside the opt-in form Include. Stacked together this would create child->child->parent, which the Plugin will not render.
 
 The parent Include can include multiple child Includes, as long as the child Includes are not stacked within each other.
+
+## Plugin updates
+
+The Includes plugin uses [YahnisElsts/plugin-update-checker](https://github.com/YahnisElsts/plugin-update-checker) to allow updates to work like any other WordPress plugin - other than it updates from GitHub instead of the official WordPress repo.
+
+Running ``` npm run version ``` automatically populates the [updates.json](https://github.com/ChrisWinters/includes/blob/master/updates.json) file. Plugin update checker reads this file to check if an update is pending.
